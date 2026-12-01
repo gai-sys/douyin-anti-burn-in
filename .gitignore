@@ -1,0 +1,23 @@
+# 构建产物
+build/
+.gradle/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 本机环境与签名（绝不提交）
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE / 系统文件
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

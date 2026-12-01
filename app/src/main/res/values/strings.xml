@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">遮挡助手</string>
+    <string name="a11y_label">遮挡助手 · 前台遮挡</string>
+    <string name="a11y_description">监听窗口切换以维护当前前台应用，仅在列表内应用处于前台时显示黑色遮挡窗。事件驱动、不轮询、不联网。</string>
+</resources>
